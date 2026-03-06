@@ -1,0 +1,70 @@
+{
+  "business_name": "Orange County Pool & Spa Service",
+  "phone_tollfree": "888-346-2474",
+  "phone_south_oc": "949-955-2474",
+  "phone_central_north_oc": "714-671-0882",
+  "fax": "714-671-0701",
+  "email": "info@ocpoolspa.com",
+  "address": "P.O. Box 17577, Anaheim Hills, CA 92817-7577",
+  "hours": "Monday-Friday: 8am - 4:30pm | Saturday: By appointment | Sunday: Closed",
+  "in_business_since": "1996",
+  "years_in_business": "30",
+  "clients_served": "Over 27,000 satisfied clients",
+  "bbb_rating": "A+",
+  "offices": ["Yorba Linda", "Mission Viejo", "San Clemente"],
+  "mission": "To be the most professional pool service you'll ever hire and reflective in our workmanship.",
+  "about": "Orange County Pool & Spa Service has been helping pool owners enjoy their pools for the past 30 years. Serving over 32,000 residential and commercial customers in Orange County and surrounding communities. Ranked #1 online pool and spa service in Orange County, CA and #1 in customer retention and satisfaction.",
+  "credentials": [
+    "Fully bonded and insured",
+    "Licensed service technicians",
+    "A+ BBB rating",
+    "No undocumented laborers",
+    "Full background checks on all staff",
+    "Uses only top-quality parts and chemicals"
+  ],
+  "services": [
+    "Weekly Pool & Spa Maintenance",
+    "Weekly Spa Only Service",
+    "Bi-Weekly Spa Only Service",
+    "New Pool Owner Orientations",
+    "Pool/Spa Inspection Service",
+    "Energy Saving Pump Upgrades",
+    "Pool Heater Installation & Repair",
+    "Filter Cleaning Service",
+    "Pool Automation (Installation, Troubleshooting, Repair)",
+    "Salt Systems (Maintenance and Conversions)",
+    "Portable Spa Troubleshooting and Repairs",
+    "Pool Acid Washing",
+    "Pool Tile Cleaning & Repair",
+    "Mastic Replacement",
+    "Pool Rock Painting and Faux Rock Retexturing",
+    "Green Pool Turn Around Service",
+    "Water Changing & New Water Start-up",
+    "Pool and Spa Lighting"
+  ],
+  "social_links": {
+    "facebook": "https://www.facebook.com/orangecountypoolandspa/"
+  },
+  "testimonials": [
+    { "name": "Jill - Tustin Homeowners", "text": "I've now worked with Orange County Pool & Spa for the last 10 years...OCPS has consistently been Efficent, Reliable & HONEST!" },
+    { "name": "Efren Hernandez - Mission Viejo, CA", "text": "OCPS has surprised me with their excellent service and promptness. They answer the phone and show up!" },
+    { "name": "Alan B", "text": "Excellent service every time, its great to have real professionals working on our pool." },
+    { "name": "Donald Hensarling", "text": "I have had pools since 1985 and have never received better service. Your staff is prompt, courteous and knowledgeable." },
+    { "name": "Larry Franklyn II", "text": "They are the most professional pool service company to date...Neat, clean, on time, affordable!" },
+    { "name": "Y. Langel", "text": "I can honestly say I have never had a snag with OC Pool...5-stars HIGHLY RECOMMEND!!!!" }
+  ],
+  "brand_colors": {
+    "primary": "#0077b6",
+    "secondary": "#00b4d8",
+    "accent": "#48cae4",
+    "dark": "#023e8a"
+  },
+  "images_downloaded": [
+    "assets/images/header_02.webp",
+    "assets/images/pic1_17.webp",
+    "assets/images/pic2_19.webp",
+    "assets/images/pic3_21.webp",
+    "assets/images/home_05.webp",
+    "assets/images/satifaction.webp"
+  ]
+}
