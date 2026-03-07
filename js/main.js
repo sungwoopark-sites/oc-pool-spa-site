@@ -1,41 +1,35 @@
-// Scroll animation observer
-const observer = new IntersectionObserver(
-  (entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
-  { threshold: 0.12 }
-);
-document.querySelectorAll('.animate-fade-up').forEach(el => observer.observe(el));
-
-// Hamburger menu
-const hamburger = document.getElementById('hamburger');
+// Mobile nav toggle
+const hamburger = document.querySelector('.hamburger');
 const mobileNav = document.getElementById('mobile-nav');
 
-hamburger?.addEventListener('click', () => {
-  const isOpen = mobileNav.classList.contains('open');
-  mobileNav.classList.toggle('open', !isOpen);
-  hamburger.setAttribute('aria-expanded', String(!isOpen));
-  mobileNav.setAttribute('aria-hidden', String(isOpen));
+if (hamburger && mobileNav) {
+  hamburger.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', isOpen);
+    mobileNav.setAttribute('aria-hidden', !isOpen);
+    mobileNav.querySelectorAll('a').forEach(a => {
+      a.setAttribute('tabindex', isOpen ? '0' : '-1');
+    });
+  });
+  // Close on link click
   mobileNav.querySelectorAll('a').forEach(a => {
-    a.setAttribute('tabindex', isOpen ? '-1' : '0');
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileNav.setAttribute('aria-hidden', 'true');
+      mobileNav.querySelectorAll('a').forEach(link => link.setAttribute('tabindex', '-1'));
+    });
   });
-});
+}
 
-// Close mobile nav on link click
-mobileNav?.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    mobileNav.classList.remove('open');
-    hamburger?.setAttribute('aria-expanded', 'false');
-    mobileNav.setAttribute('aria-hidden', 'true');
-    mobileNav.querySelectorAll('a').forEach(a => a.setAttribute('tabindex', '-1'));
-  });
-});
-
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
     }
   });
-});
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));

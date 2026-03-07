@@ -1,31 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Orange County Pool & Spa Service | Pool Cleaning & Repair OC</title>
-  <meta name="description" content="Orange County Pool & Spa Service — 30 years serving OC. Weekly pool cleaning, equipment repair, heater service, and pool remodeling. A+ BBB. Call 888-346-2474." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orange County Pool &amp; Spa Service | Pool Cleaning &amp; Repair Since 1996</title>
+  <meta name="description" content="Orange County Pool &amp; Spa Service — Thousands of satisfied clients since 1996. Weekly pool cleaning, repairs, heater service, and more. Call (714) 686-7756.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Orange County Pool & Spa Service | OC's #1 Pool Service" />
-  <meta property="og:description" content="30 years, 27,000+ satisfied clients. Weekly pool cleaning, equipment repair, and pool remodeling in Orange County. A+ BBB rated." />
-  <meta property="og:image" content="https://oc-pool-spa-site.vercel.app/assets/images/header_02.webp" />
-  <meta property="og:url" content="https://oc-pool-spa-site.vercel.app/" />
-  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Orange County Pool &amp; Spa Service">
+  <meta property="og:description" content="Consistent top quality pool service, installations and repairs at a fair price. Serving 75+ Orange County communities since 1996.">
+  <meta property="og:image" content="https://oc-pool-spa-site.vercel.app/assets/images/pool-main.webp">
+  <meta property="og:url" content="https://oc-pool-spa-site.vercel.app">
+  <meta property="og:type" content="website">
 
-  <!-- Preload hero image -->
-  <link rel="preload" as="image" href="assets/images/header_02.webp" fetchpriority="high" />
-  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
-  <!-- Fonts (async) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap&font-display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap&font-display=swap" /></noscript>
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="css/animations.css" /></noscript>
+  <!-- Hero image preload (LCP) -->
+  <link rel="preload" as="image" href="assets/images/pool-main.webp">
+
+  <!-- Critical CSS inlined -->
+  <style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--blue:#004080;--blue-dark:#002a5c;--blue-mid:#0066b3;--blue-light:#0099cc;--teal:#00b4cc;--black:#111;--gray-dark:#333;--gray:#666;--gray-light:#f0f7fb;--white:#fff;--font-heading:'Montserrat','Arial Black',sans-serif;--font-body:'Open Sans',Arial,sans-serif;--container:1200px;--radius:8px;--shadow:0 4px 20px rgba(0,64,128,.12)}
+  html{scroll-behavior:smooth;font-size:16px}
+  body{font-family:var(--font-body);color:var(--gray-dark);background:var(--white);line-height:1.6}
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--blue-light);text-decoration:underline}
+  a:hover{color:var(--blue)}
+  .container{max-width:var(--container);margin:0 auto;padding:0 24px}
+  .section{padding:80px 0}
+  .btn{display:inline-block;padding:14px 32px;border-radius:var(--radius);font-family:var(--font-heading);font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:all .2s ease;line-height:1}
+  .btn-primary{background:var(--blue-light);color:var(--white);border-color:var(--blue-light)}
+  .btn-primary:hover{background:var(--blue);border-color:var(--blue);color:var(--white)}
+  .btn-outline{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn-outline:hover{background:var(--white);color:var(--blue)}
+  .btn-white{background:var(--white);color:var(--blue);border-color:var(--white)}
+  .btn-white:hover{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn-full{width:100%;text-align:center}
+  .site-header{position:sticky;top:0;z-index:100;background:var(--white);box-shadow:0 2px 12px rgba(0,64,128,.1)}
+  .header-inner{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:14px}
+  .logo-text{font-family:var(--font-heading);font-weight:800;font-size:1.15rem;color:var(--black);text-decoration:none;display:block}
+  .logo-accent{color:var(--blue-light)}
+  .logo-sub{font-size:.65rem;color:var(--gray);text-transform:uppercase;letter-spacing:.1em;display:block}
+  .main-nav{margin-left:auto}
+  .main-nav ul{list-style:none;display:flex;gap:24px}
+  .main-nav a{font-family:var(--font-heading);font-weight:600;font-size:.9rem;color:var(--gray-dark);text-decoration:none;transition:color .2s}
+  .main-nav a:hover{color:var(--blue-light)}
+  .cta-phone{font-family:var(--font-heading);font-weight:700;font-size:.95rem;color:var(--white);background:var(--blue-light);padding:10px 20px;border-radius:var(--radius);text-decoration:none;white-space:nowrap;transition:background .2s}
+  .cta-phone:hover{background:var(--blue);color:var(--white)}
+  .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;margin-left:8px}
+  .hamburger span{display:block;width:24px;height:3px;background:var(--black);border-radius:2px;transition:all .3s}
+  .mobile-nav{display:none;background:var(--white);border-top:1px solid #eee;padding:8px 0}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:block;padding:12px 24px;font-family:var(--font-heading);font-weight:600;color:var(--gray-dark);text-decoration:none;border-bottom:1px solid #f0f0f0;transition:color .2s}
+  .mobile-nav a:hover{color:var(--blue-light)}
+  .promo-bar{background:var(--blue-light);color:var(--white);text-align:center;padding:10px 24px;font-family:var(--font-heading);font-size:.85rem;font-weight:600;letter-spacing:.03em}
+  .hero{position:relative;min-height:85vh;display:flex;align-items:center;overflow:hidden;background:linear-gradient(135deg,#001f40 0%,#004080 55%,#0066b3 100%)}
+  .hero-bg{position:absolute;inset:0;z-index:0;opacity:.08}
+  .hero-content{position:relative;z-index:1;color:var(--white);padding-top:80px;padding-bottom:80px;display:flex;align-items:center;gap:60px;justify-content:space-between}
+  .hero-text{flex:1;min-width:0}
+  .hero-visual{flex-shrink:0}
+  .hero-visual img{width:260px;height:auto;border-radius:12px;border:4px solid rgba(255,255,255,.2);box-shadow:0 12px 40px rgba(0,0,0,.4)}
+  .hero-eyebrow{font-family:var(--font-heading);font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+  .hero-title{font-family:var(--font-heading);font-size:clamp(2rem,5.5vw,3.6rem);font-weight:800;line-height:1.1;margin-bottom:16px}
+  .hero-subtitle{font-size:1.1rem;opacity:.9;margin-bottom:8px}
+  .hero-area{font-size:.9rem;opacity:.7;margin-bottom:36px}
+  .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+  @media(max-width:768px){.main-nav{display:none}.cta-phone{display:none}.hamburger{display:flex;margin-left:auto}.hero{min-height:70vh}.hero-ctas{flex-direction:column;align-items:flex-start}.hero-visual{display:none}}
+  @media(max-width:480px){.hero-title{font-size:1.8rem}}
+  </style>
+
+  <!-- Non-critical CSS (deferred) -->
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+
+  <!-- Animations (deferred) -->
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+
+  <!-- Google Fonts (non-blocking) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"></noscript>
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -33,323 +93,278 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Orange County Pool & Spa Service",
-    "url": "https://oc-pool-spa-site.vercel.app/",
-    "image": "https://oc-pool-spa-site.vercel.app/assets/images/header_02.webp",
-    "telephone": "888-346-2474",
-    "email": "info@ocpoolspa.com",
+    "url": "https://oc-pool-spa-site.vercel.app",
+    "telephone": "(714) 686-7756",
+    "email": "ocpoolspas@aol.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "P.O. Box 17577",
-      "addressLocality": "Anaheim Hills",
       "addressRegion": "CA",
-      "postalCode": "92817",
       "addressCountry": "US"
     },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-        "opens": "08:00",
-        "closes": "16:30"
-      }
-    ],
-    "sameAs": ["https://www.facebook.com/orangecountypoolandspa/"]
+    "image": "https://oc-pool-spa-site.vercel.app/assets/images/pool-main.webp",
+    "description": "Consistent top quality pool service, installations and repairs at a fair price. Serving 75+ Orange County communities since 1996.",
+    "foundingDate": "1996"
   }
   </script>
 </head>
 <body>
 
-  <!-- Header / Nav -->
-  <header class="site-header" id="top">
+  <!-- PROMO BAR -->
+  <div class="promo-bar" role="banner">
+    Special Offer: $50 Off Your First Month of Pool Cleaning or Pool Repair Over $100 — New Customers Only
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
     <div class="container header-inner">
-      <div class="brand">
-        <a href="#top" class="brand-link">
-          <span class="brand-icon">&#x2299;</span>
-          <span class="brand-name">OC Pool &amp; Spa</span>
-        </a>
+      <div class="logo">
+        <a href="#" class="logo-text">Orange County <span class="logo-accent">Pool &amp; Spa</span> Service</a>
+        <span class="logo-sub">Serving Orange County Since 1996</span>
       </div>
       <nav class="main-nav" aria-label="Main navigation">
-        <ul class="nav-list">
+        <ul>
           <li><a href="#services">Services</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#service-area">Service Area</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a href="tel:8883462474" class="btn btn-primary nav-cta">Call Us Free</a>
-      <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <a href="tel:7146867756" class="cta-phone" aria-label="Call (714) 686-7756">(714) 686-7756</a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <!-- Mobile nav -->
     <nav class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
       <ul>
         <li><a href="#services" tabindex="-1">Services</a></li>
         <li><a href="#about" tabindex="-1">About</a></li>
-        <li><a href="#testimonials" tabindex="-1">Reviews</a></li>
+        <li><a href="#service-area" tabindex="-1">Service Area</a></li>
         <li><a href="#contact" tabindex="-1">Contact</a></li>
-        <li><a href="tel:8883462474" class="btn btn-primary" tabindex="-1">888-346-2474</a></li>
+        <li><a href="tel:7146867756" tabindex="-1">(714) 686-7756</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
 
-    <!-- Hero Section -->
+    <!-- HERO -->
     <section class="hero" aria-label="Hero">
-      <div class="hero-bg" aria-hidden="true">
-        <img src="assets/images/header_02.webp" alt="" width="765" height="147" fetchpriority="high" class="hero-bg-img" />
-        <div class="hero-overlay"></div>
-      </div>
-      <div class="container hero-content">
-        <div class="hero-badge animate-fade-up">Orange County&rsquo;s #1 Pool Service Since 1996</div>
-        <h1 class="animate-fade-up delay-1">Clean Pools. Reliable Service.<br />30 Years of Expertise.</h1>
-        <p class="hero-sub animate-fade-up delay-2">Orange County Pool &amp; Spa Service — Over 27,000 satisfied clients. A+ BBB rated. Fully bonded &amp; insured.</p>
-        <div class="hero-phones animate-fade-up delay-3">
-          <a href="tel:8883462474" class="btn btn-primary btn-lg">Toll-Free: 888-346-2474</a>
-          <a href="tel:9499552474" class="btn btn-outline btn-lg">South OC: 949-955-2474</a>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Reliable &amp; Experienced · Since 1996</p>
+          <h1 class="hero-title">Orange County Pool &amp; Spa Service</h1>
+          <p class="hero-subtitle">Thousands of Satisfied Clients</p>
+          <p class="hero-area">Serving 75+ Orange County Communities</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+            <a href="tel:7146867756" class="btn btn-outline">(714) 686-7756</a>
+          </div>
         </div>
-        <div class="hero-badges animate-fade-up delay-4">
-          <span class="trust-badge">&#x2713; A+ BBB Rating</span>
-          <span class="trust-badge">&#x2713; Fully Bonded &amp; Insured</span>
-          <span class="trust-badge">&#x2713; Licensed Technicians</span>
-          <span class="trust-badge">&#x2713; Background-Checked Staff</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Stats Bar -->
-    <section class="stats-bar" aria-label="Company statistics">
-      <div class="container stats-grid">
-        <div class="stat animate-fade-up">
-          <span class="stat-num">30+</span>
-          <span class="stat-label">Years Serving OC</span>
-        </div>
-        <div class="stat animate-fade-up delay-1">
-          <span class="stat-num">27,000+</span>
-          <span class="stat-label">Satisfied Clients</span>
-        </div>
-        <div class="stat animate-fade-up delay-2">
-          <span class="stat-num">A+</span>
-          <span class="stat-label">BBB Rating</span>
-        </div>
-        <div class="stat animate-fade-up delay-3">
-          <span class="stat-num">3</span>
-          <span class="stat-label">Office Locations</span>
+        <div class="hero-visual">
+          <img
+            src="assets/images/pool-main.webp"
+            alt="Orange County Pool and Spa Service — pool maintenance professionals"
+            width="354"
+            height="204"
+            fetchpriority="high"
+          >
         </div>
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services" aria-label="Services">
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
       <div class="container">
-        <div class="section-header animate-fade-up">
-          <h2>Our Pool &amp; Spa Services</h2>
-          <p>Comprehensive pool care for Orange County homeowners and commercial properties</p>
-        </div>
-        <div class="services-grid">
-          <div class="service-card animate-fade-up">
-            <div class="service-icon" aria-hidden="true">
-              <img src="assets/images/pic1_17.webp" alt="Pool maintenance service" width="162" height="181" loading="lazy" />
+        <h2 id="services-heading" class="section-title center">Our Services</h2>
+        <p class="section-sub">Consistent top quality pool and spa service, installations, and repairs at a fair price — on time, the first time.</p>
+
+        <div class="service-categories">
+
+          <div class="service-category fade-up">
+            <div class="service-category-icon" aria-hidden="true">
+              <img src="assets/images/pool-service.webp" alt="Weekly pool maintenance service" width="359" height="147" loading="lazy">
             </div>
-            <h3>Weekly Maintenance</h3>
-            <p>Once-weekly service including debris netting, tile brushing, chemical testing and adjustment, vacuuming, and skimmer basket emptying.</p>
+            <h3>Regular Maintenance</h3>
+            <ul class="service-list">
+              <li>Weekly Pool Service</li>
+              <li>Bi-weekly Spa Service</li>
+              <li>Filter Cleaning</li>
+              <li>Tile Cleaning</li>
+              <li>New Owner Orientations</li>
+              <li>Pool Inspections</li>
+            </ul>
           </div>
-          <div class="service-card animate-fade-up delay-1">
-            <div class="service-icon" aria-hidden="true">
-              <img src="assets/images/pic2_19.webp" alt="Pool equipment repair" width="162" height="181" loading="lazy" />
+
+          <div class="service-category fade-up">
+            <div class="service-category-icon" aria-hidden="true">
+              <img src="assets/images/pool-repair.webp" alt="Pool repairs and equipment service" width="334" height="130" loading="lazy">
             </div>
-            <h3>Equipment Repair &amp; Installation</h3>
-            <p>Pool heater repair and replacement, energy-saving pump upgrades, filter cleaning, salt system maintenance, and pool automation.</p>
+            <h3>Repairs &amp; Equipment</h3>
+            <ul class="service-list">
+              <li>Pool Pump Repair</li>
+              <li>Motor Repair</li>
+              <li>Pump Seals</li>
+              <li>Heater Repair</li>
+              <li>Heater Installations</li>
+              <li>Filter Installations</li>
+              <li>Hot Tub Repair</li>
+              <li>Automation</li>
+            </ul>
           </div>
-          <div class="service-card animate-fade-up delay-2">
-            <div class="service-icon" aria-hidden="true">
-              <img src="assets/images/pic3_21.webp" alt="Pool restoration services" width="162" height="181" loading="lazy" />
+
+          <div class="service-category fade-up">
+            <div class="service-category-icon" aria-hidden="true">
+              <img src="assets/images/pool-equipment.webp" alt="Pool specialty services" width="193" height="153" loading="lazy">
             </div>
-            <h3>Restoration &amp; Remodeling</h3>
-            <p>Acid washing, pool tile cleaning, mastic replacement, rock painting, green pool turnaround, replastering, and complete pool remodeling.</p>
+            <h3>Specialty Services</h3>
+            <ul class="service-list">
+              <li>Acid Washing</li>
+              <li>Chlorine Washing</li>
+              <li>Green to Clean</li>
+              <li>Salt Pools</li>
+              <li>Underwater Lighting</li>
+              <li>Deck-O-Seal Mastic</li>
+              <li>Spa Covers</li>
+              <li>Upgrades</li>
+              <li>New Plaster Startups</li>
+            </ul>
           </div>
-          <div class="service-card animate-fade-up delay-3">
-            <div class="service-card-text-only">
-              <div class="service-emoji" aria-hidden="true">&#x1F30A;</div>
-            </div>
-            <h3>Spa Services</h3>
-            <p>Weekly or bi-weekly spa maintenance, portable spa troubleshooting and repairs, digital and analog control system service.</p>
-          </div>
-          <div class="service-card animate-fade-up delay-4">
-            <div class="service-card-text-only">
-              <div class="service-emoji" aria-hidden="true">&#x1F4A1;</div>
-            </div>
-            <h3>Lighting &amp; Automation</h3>
-            <p>Pool and spa lighting repair and upgrades (120v, low-voltage, fiber-optic, color-changing LED). Automation including remote and iPhone app control.</p>
-          </div>
-          <div class="service-card animate-fade-up delay-5">
-            <div class="service-card-text-only">
-              <div class="service-emoji" aria-hidden="true">&#x1F50D;</div>
-            </div>
-            <h3>Inspections &amp; Orientations</h3>
-            <p>New pool owner orientations ($125), pool/spa inspection service with detailed reports ($125 + optional $65 for 7-page report).</p>
-          </div>
-        </div>
-        <div class="services-cta animate-fade-up">
-          <p>Hours: Mon&ndash;Fri 8am&ndash;4:30pm &bull; Sat by appointment</p>
-          <a href="#contact" class="btn btn-primary btn-lg">Request Service</a>
+
         </div>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about" aria-label="About us">
+    <!-- ABOUT -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
       <div class="container about-grid">
-        <div class="about-content animate-fade-up">
-          <h2>Trusted by Orange County Since 1996</h2>
-          <p class="about-lead">Orange County Pool &amp; Spa Service has been helping pool owners enjoy their pools for 30 years, serving over 27,000 satisfied clients across Orange County and surrounding communities.</p>
-          <p>Our mission: <em>&ldquo;To be the most professional pool service you&rsquo;ll ever hire and reflective in our workmanship.&rdquo;</em></p>
-          <ul class="credentials-list">
-            <li>&#x2714; Fully bonded and insured</li>
-            <li>&#x2714; Licensed service technicians for all licensed work</li>
-            <li>&#x2714; A+ BBB rating</li>
-            <li>&#x2714; No undocumented laborers</li>
-            <li>&#x2714; Full background checks on all staff</li>
-            <li>&#x2714; Only top-quality parts and chemicals</li>
-          </ul>
-          <p class="about-offices"><strong>Office Locations:</strong> Yorba Linda &bull; Mission Viejo &bull; San Clemente</p>
+        <div class="about-img-wrap fade-up">
+          <img
+            src="assets/images/banner.webp"
+            alt="Orange County Pool and Spa Service team"
+            width="726"
+            height="161"
+            loading="lazy"
+          >
         </div>
-        <div class="about-image animate-fade-up delay-2">
-          <img src="assets/images/satifaction.webp" alt="Orange County Pool & Spa Service satisfaction guarantee" width="245" height="51" loading="lazy" />
-          <div class="about-rank-badge">
-            <span class="rank-title">Ranked #1</span>
-            <span class="rank-sub">Online Pool &amp; Spa Service in Orange County</span>
-          </div>
+        <div class="about-content fade-up">
+          <h2 id="about-heading" class="section-title">About Us</h2>
+          <p class="about-lead">Serving Orange County Pool &amp; Spa Owners Since 1996</p>
+          <p>Orange County Pool &amp; Spa Service has provided consistent top quality pool service, installations and repairs at a fair price to thousands of satisfied clients since 1996.</p>
+          <p>We welcome any opportunity to discuss your project in detail. If you have any concerns, they will be promptly resolved.</p>
+          <a href="#contact" class="btn btn-primary">Contact Us Today</a>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials" id="testimonials" aria-label="Customer testimonials">
+    <!-- SERVICE AREA -->
+    <section class="service-area section" id="service-area" aria-labelledby="area-heading">
       <div class="container">
-        <div class="section-header animate-fade-up">
-          <h2>What Our Clients Say</h2>
-          <p>Real testimonials from Orange County pool owners</p>
+        <h2 id="area-heading" class="section-title center white-title">Serving 75+ Orange County Cities</h2>
+        <p class="section-sub white-sub">We provide pool and spa service throughout Orange County and surrounding communities.</p>
+        <div class="area-cities">
+          <span>Anaheim</span><span>Anaheim Hills</span><span>Brea</span><span>Buena Park</span>
+          <span>Costa Mesa</span><span>Corona Del Mar</span><span>Coto De Caza</span><span>Cypress</span>
+          <span>Dana Point</span><span>Fountain Valley</span><span>Fullerton</span><span>Garden Grove</span>
+          <span>Huntington Beach</span><span>Huntington Harbor</span><span>Irvine</span><span>La Habra</span>
+          <span>Laguna Beach</span><span>Laguna Hills</span><span>Laguna Niguel</span><span>Laguna Woods</span>
+          <span>Lido Island</span><span>Mission Viejo</span><span>Newport Beach</span><span>Newport Coast</span>
+          <span>Orange</span><span>Placentia</span><span>Rancho Santa Margarita</span><span>San Clemente</span>
+          <span>San Juan Capistrano</span><span>Santa Ana</span><span>Seal Beach</span><span>Trabuco Canyon</span>
+          <span>Tustin</span><span>Villa Park</span><span>Westminster</span><span>Yorba Linda</span>
+          <span>+ Many More</span>
         </div>
-        <div class="testimonials-grid">
-          <div class="testimonial-card animate-fade-up">
-            <p>&ldquo;I&rsquo;ve now worked with Orange County Pool &amp; Spa for the last 10 years...OCPS has consistently been Efficient, Reliable &amp; HONEST!&rdquo;</p>
-            <cite>&mdash; Jill, Tustin Homeowners</cite>
-          </div>
-          <div class="testimonial-card animate-fade-up delay-1">
-            <p>&ldquo;OCPS has surprised me with their excellent service and promptness. They answer the phone and show up!&rdquo;</p>
-            <cite>&mdash; Efren Hernandez, Mission Viejo, CA</cite>
-          </div>
-          <div class="testimonial-card animate-fade-up delay-2">
-            <p>&ldquo;I have had pools since 1985 and have never received better service. Your staff is prompt, courteous and knowledgeable.&rdquo;</p>
-            <cite>&mdash; Donald Hensarling</cite>
-          </div>
-          <div class="testimonial-card animate-fade-up delay-3">
-            <p>&ldquo;They are the most professional pool service company to date...Neat, clean, on time, affordable!&rdquo;</p>
-            <cite>&mdash; Larry Franklyn II</cite>
-          </div>
-          <div class="testimonial-card animate-fade-up delay-4">
-            <p>&ldquo;Excellent service every time, it&rsquo;s great to have real professionals working on our pool.&rdquo;</p>
-            <cite>&mdash; Alan B.</cite>
-          </div>
-          <div class="testimonial-card animate-fade-up delay-5">
-            <p>&ldquo;I can honestly say I have never had a snag with OC Pool...5-stars HIGHLY RECOMMEND!!!!&rdquo;</p>
-            <cite>&mdash; Y. Langel</cite>
-          </div>
+        <div class="area-cta">
+          <a href="#contact" class="btn btn-white">Schedule Service in Your City</a>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact" aria-label="Contact us">
+    <!-- CONTACT -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
       <div class="container contact-grid">
-        <div class="contact-info animate-fade-up">
-          <h2>Get in Touch</h2>
+        <div class="contact-info fade-up">
+          <h2 id="contact-heading" class="section-title">Contact Us</h2>
+          <p>We welcome any opportunity to discuss your pool or spa project. Call us or send a message and we will get back to you promptly.</p>
           <div class="contact-detail">
-            <h3>Phone</h3>
-            <p><a href="tel:8883462474">888-346-2474</a> (Toll Free)</p>
-            <p><a href="tel:9499552474">949-955-2474</a> (South OC)</p>
-            <p><a href="tel:7146710882">714-671-0882</a> (Central &amp; North OC)</p>
+            <strong>Phone</strong>
+            <a href="tel:7146867756">(714) 686-7756</a>
           </div>
           <div class="contact-detail">
-            <h3>Email</h3>
-            <p><a href="mailto:info@ocpoolspa.com">info@ocpoolspa.com</a></p>
+            <strong>Email</strong>
+            <a href="mailto:ocpoolspas@aol.com">ocpoolspas@aol.com</a>
           </div>
           <div class="contact-detail">
-            <h3>Mailing Address</h3>
-            <p>P.O. Box 17577<br />Anaheim Hills, CA 92817-7577</p>
+            <strong>Service Area</strong>
+            <span>Orange County, CA &amp; Surrounding Cities</span>
           </div>
-          <div class="contact-detail">
-            <h3>Hours</h3>
-            <p>Mon&ndash;Fri: 8:00am &ndash; 4:30pm<br />Saturday: By appointment<br />Sunday: Closed</p>
-          </div>
-          <div class="contact-social">
-            <a href="https://www.facebook.com/orangecountypoolandspa/" target="_blank" rel="noopener noreferrer" class="social-link">Facebook</a>
+          <div class="promo-card">
+            <p class="promo-title">New Customer Special</p>
+            <p>$50 off first month of pool cleaning or pool repair over $100</p>
           </div>
         </div>
-        <div class="contact-form animate-fade-up delay-2">
-          <h3>Send Us a Message</h3>
-          <form action="https://formspree.io/f/xyzformspree" method="POST">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" required autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" required autocomplete="email" />
-            </div>
-            <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" />
-            </div>
-            <div class="form-group">
-              <label for="service">Service Needed</label>
-              <select id="service" name="service">
-                <option value="">Select a service...</option>
-                <option>Weekly Pool Maintenance</option>
-                <option>Equipment Repair</option>
-                <option>Pool Heater Service</option>
-                <option>Pool Inspection</option>
-                <option>Acid Washing / Restoration</option>
-                <option>Pool Remodeling</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-          </form>
-        </div>
+        <form class="contact-form fade-up" action="https://formspree.io/f/xyzformspree" method="POST" aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Your phone number">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="Your email">
+          </div>
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="Your city in Orange County">
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>Weekly Pool Service</option>
+              <option>Bi-weekly Spa Service</option>
+              <option>Pool Repair</option>
+              <option>Heater Service</option>
+              <option>Filter Cleaning</option>
+              <option>Acid Washing</option>
+              <option>Green to Clean</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your pool or spa service needs"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <strong>Orange County Pool &amp; Spa Service</strong>
-        <p>Serving Orange County since 1996</p>
+        <p class="footer-name">Orange County Pool &amp; Spa Service</p>
+        <p>Serving Orange County Since 1996</p>
       </div>
       <div class="footer-links">
         <a href="#services">Services</a>
         <a href="#about">About</a>
-        <a href="#testimonials">Reviews</a>
+        <a href="#service-area">Service Area</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-contact">
-        <a href="tel:8883462474">888-346-2474</a>
-        <a href="mailto:info@ocpoolspa.com">info@ocpoolspa.com</a>
+        <a href="tel:7146867756">(714) 686-7756</a>
+        <a href="mailto:ocpoolspas@aol.com">ocpoolspas@aol.com</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2026 Orange County Pool &amp; Spa Service. All rights reserved.</p>
-      </div>
+      <p>&copy; 2026 Orange County Pool &amp; Spa Service. All rights reserved.</p>
     </div>
   </footer>
 
